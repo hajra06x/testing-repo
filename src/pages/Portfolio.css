@@ -124,7 +124,7 @@
   border-radius: 8px; /* Softer edges */
   text-decoration: none;
   font-weight: 600;
-  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, 0.3s ease, box-shadow 0.3s ease;
   cursor: pointer;
   /* Soft shadow for depth */
   box-shadow: 0 4px 10px rgba(201, 140, 86, 0.3);

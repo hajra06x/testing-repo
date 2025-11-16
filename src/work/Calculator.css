@@ -65,7 +65,7 @@
   font-size: 1.3rem; /* Slightly larger font */
   font-weight: 500;
   color: #333333; /* Dark text on light buttons */
-  transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  transition: 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
   cursor: pointer;
 }
 
