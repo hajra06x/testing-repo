@@ -1,0 +1,84 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  /* Changed from solid dark blue to near-white with slight transparency. */
+  /* This creates a "frosted glass" effect over content as you scroll. */
+  background-color: rgba(255, 255, 255, 0.95); 
+  /* Added a very subtle shadow for elevation */
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.05); 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Slightly reduced height for a sleeker profile */
+  height: 60px; 
+  /* Reduced horizontal padding */
+  padding: 0 40px; 
+  z-index: 1000;
+  /* Smooth transition for when the background might change (e.g., on scroll) */
+  transition: background-color 0.4s ease; 
+}
+
+.logo {
+  /* Changed from white to deep black for high contrast */
+  color: #1a1a1a; 
+  font-size: 24px; /* Slightly larger logo */
+  font-weight: 700; /* Bolder font */
+  letter-spacing: -0.5px; /* Tighter letter-spacing for a modern look */
+  text-transform: uppercase;
+}
+
+.logo-highlight {
+  /* Changed from vibrant aqua to a subtle, classy gold/tan accent */
+  color: #c98c56; 
+  font-weight: 800;
+}
+
+.nav-menu {
+  display: flex;
+  /* Reduced gap for a tighter, cleaner menu */
+  gap: 20px; 
+  list-style: none;
+}
+
+.nav-menu li a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  /* Changed from light slate to deep gray for better contrast on white background */
+  color: #555555; 
+  font-weight: 500;
+  padding: 5px 0; /* Vertical padding for hover target */
+  /* Simplified transition to only affect color */
+  transition: color 0.3s ease; 
+}
+
+.nav-menu li a:hover {
+  /* Hover color matches the logo highlight */
+  color: #c98c56; 
+  /* Removed transform: translateY for a fixed, minimal look */
+  /* Added a very subtle underline effect on hover */
+  border-bottom: 1px solid #c98c56;
+}
+
+.nav-menu .active {
+  /* Active link uses the accent color */
+  color: #c98c56;
+  /* Active indicator is a more subtle border */
+  border-bottom: 2px solid #c98c56;
+  padding-bottom: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 20px;
+    height: 55px; /* Reduced height for mobile */
+  }
+
+  .nav-menu {
+    display: none;
+  }
+}

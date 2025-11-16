@@ -1,0 +1,117 @@
+.todo-container {
+  width: 100%;
+  max-width: 500px; /* Slightly narrower for a more focused widget look */
+  margin: 0 auto 40px;
+  /* Changed from dark slate to clean white */
+  background: #ffffff; 
+  padding: 40px; /* Increased padding */
+  border-radius: 12px; /* Softer corners */
+  text-align: center;
+  /* Changed text color to deep charcoal */
+  color: #333333; 
+  /* Soft, prominent shadow for the 'elevated' look */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+}
+
+.todo-container h1 { 
+  margin-bottom: 25px; 
+  /* Title uses our primary Earthy Gold/Tan accent color */
+  color: #c98c56; 
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.todo-input { 
+  display: flex; 
+  justify-content: center; 
+  gap: 15px; /* Increased gap */
+}
+
+.todo-input input {
+  width: 70%;
+  padding: 12px 15px; /* Increased padding */
+  /* Input background is light gray */
+  background: #f8f8f8; 
+  /* Subtle border color */
+  border: 1px solid #e0e0e0; 
+  outline: none;
+  border-radius: 8px; /* Softer edges */
+  color: #333333;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.todo-input input:focus {
+  /* Focus highlights the border with the accent color */
+  border-color: #c98c56; 
+}
+
+.todo-input button {
+  /* Button uses the accent color */
+  background-color: #c98c56;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.todo-input button:hover { 
+  background-color: #b87c4a; 
+  transform: translateY(-1px);
+}
+
+.todo-list { 
+  list-style: none; 
+  margin-top: 30px; 
+  padding: 0; 
+}
+
+.todo-item {
+  /* List items are pure white on the slightly gray container background */
+  background: #ffffff;
+  margin: 12px 0; /* Increased margin */
+  padding: 15px 18px; 
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Soft shadow for definition */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); 
+  color: #333333;
+  transition: all 0.3s ease;
+}
+
+/* Style for completed tasks (assuming a class 'completed' is applied) */
+.todo-item.completed {
+    /* Subtly deemphasized */
+    opacity: 0.6;
+    background: #fcfcfc;
+    text-decoration: line-through;
+    color: #777777;
+}
+
+.delete-btn {
+  /* Softened the red color */
+  background: #ef5350;
+  border: none;
+  color: white;
+  padding: 8px 14px; /* Increased padding */
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.delete-btn:hover { 
+  background: #d32f2f; 
+}
+
+.no-task { 
+  color: #777777; 
+  font-style: italic; 
+  margin-top: 20px;
+}

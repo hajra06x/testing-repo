@@ -1,0 +1,123 @@
+/*
+|--------------------------------------------------------------------------
+| CSS Custom Properties (Variables) - REDEFINED
+|--------------------------------------------------------------------------
+| Updated to the Light & Airy Minimalist Palette.
+*/
+:root {
+  /* Earthy Gold/Tan accent color */
+  --color-primary: #c98c56; 
+  /* Slightly darker Earthy Gold/Tan for hover */
+  --color-primary-dark: #b87c4a; 
+  /* Main background is pure white for the card */
+  --color-background: #ffffff; 
+  /* Light gray for input fields */
+  --color-input-bg: #f8f8f8; 
+  /* Soft, light border color */
+  --color-border: #e0e0e0; 
+  /* Dark text color */
+  --color-text-dark: #333333; 
+  /* Subtle gray for secondary text/placeholder */
+  --color-text-placeholder: #a0a0a0;
+  /* Standard error red, kept clean */
+  --color-error: #e53e3e; 
+}
+
+/*
+|--------------------------------------------------------------------------
+| Weather Container (Assumed Main Wrapper)
+|--------------------------------------------------------------------------
+*/
+.weather-container {
+  width: 100%;
+  max-width: 400px;
+  background: var(--color-background);
+  padding: 40px; /* Increased padding */
+  border-radius: 16px; /* Softer, rounder edges */
+  /* Replaced border with soft shadow */
+  border: none; 
+  /* Soft, prominent shadow for the 'elevated' look */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+  display: flex;
+  flex-direction: column;
+  gap: 25px; /* Increased gap */
+  text-align: center;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Elements Styling
+|--------------------------------------------------------------------------
+*/
+.weather-title {
+  font-size: 2.2rem; /* Slightly larger title */
+  color: var(--color-primary); /* Uses accent color */
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.weather-input {
+  width: 100%;
+  padding: 14px 18px; /* Increased padding */
+  border-radius: 8px; 
+  border: 1px solid var(--color-border);
+  background-color: var(--color-input-bg);
+  color: var(--color-text-dark); /* Dark text on light background */
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.weather-input:focus {
+  outline: none; 
+  /* Focus highlights the border with the accent color */
+  border-color: var(--color-primary); 
+}
+
+.weather-input::placeholder {
+  color: var(--color-text-placeholder);
+}
+
+.weather-btn {
+  width: 100%;
+  padding: 14px 0; /* Increased padding */
+  background-color: var(--color-primary); /* Uses accent color */
+  border: none;
+  border-radius: 8px;
+  color: var(--color-text-light); /* Defined as white in default scope */
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  /* Soft button shadow */
+  box-shadow: 0 4px 10px rgba(201, 140, 86, 0.3); 
+}
+
+.weather-btn:hover {
+  background-color: var(--color-primary-dark);
+  /* Subtle lift on hover */
+  transform: translateY(-2px); 
+  box-shadow: 0 6px 15px rgba(201, 140, 86, 0.4);
+}
+
+.weather-error {
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+.weather-result {
+  margin-top: 20px;
+  /* Changed border style to a subtle dashed line for a cleaner look */
+  border-top: 1px dashed var(--color-border); 
+  padding-top: 20px;
+  color: var(--color-text-dark); /* Ensure result text is dark */
+  font-size: 1.1rem;
+}
+
+.weather-desc {
+  text-transform: capitalize;
+  font-style: italic;
+  font-weight: 500;
+  /* Description uses the accent color for prominence */
+  color: var(--color-primary); 
+  margin-top: 5px;
+}

@@ -1,0 +1,142 @@
+
+..contact-page {
+  margin-top: 90px;
+  width: 100%;
+  max-width: 550px; /* Slightly narrower form for a focused look */
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Changed from deep dark (#0d1117) to clean white */
+  background: #ffffff; 
+  /* Changed from white to deep charcoal text */
+  color: #333333; 
+  padding: 50px; /* Increased vertical padding */
+  border-radius: 16px; /* Increased border-radius for softness */
+  /* Soft, prominent shadow for the 'elevated' clay look */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 2.2rem; /* Slightly larger title */
+  /* Title uses our primary Earthy Gold/Tan accent color */
+  color: #c98c56; 
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.contact-subtitle {
+  font-size: 1.05rem;
+  /* Subtle, readable mid-gray */
+  color: #777777; 
+  margin-bottom: 35px; /* Increased separation */
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  /* Increased gap for better visual separation */
+  gap: 20px; 
+  width: 100%;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px; /* Moved icon slightly right */
+  top: 50%;
+  transform: translateY(-50%);
+  /* Icon uses the accent color */
+  color: #c98c56; 
+  font-size: 1.1rem; /* Slightly smaller icon */
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  /* Increased padding */
+  padding: 15px 15px 15px 45px; 
+  /* Changed from dark input to a very light gray background */
+  background: #f8f8f8; 
+  /* Subtle, light border */
+  border: 1px solid #e0e0e0; 
+  border-radius: 8px; /* Slightly more rounded inputs */
+  /* Dark text color */
+  color: #333333; 
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 150px; /* Taller text area */
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  /* Subtle placeholder color */
+  color: #a0a0a0; 
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  /* Border focuses to the accent color */
+  border-color: #c98c56; 
+  /* Soft focus shadow using the accent color */
+  box-shadow: 0 0 8px rgba(201, 140, 86, 0.2); 
+  background: #ffffff; /* White background on focus */
+}
+
+.contact-btn {
+  padding: 15px; /* Increased padding */
+  /* Button uses the accent color */
+  background-color: #c98c56; 
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 600; /* Bolder text */
+  cursor: pointer;
+  transition: 0.3s ease;
+  letter-spacing: 0.5px;
+  /* Added a small shadow for depth */
+  box-shadow: 0 4px 10px rgba(201, 140, 86, 0.3);
+}
+
+.contact-btn:hover {
+  /* Slightly darker accent color on hover */
+  background-color: #b87c4a; 
+  /* Subtle lift effect */
+  transform: translateY(-3px); 
+  box-shadow: 0 6px 15px rgba(201, 140, 86, 0.4);
+}
+
+.success-text {
+  margin-top: 10px;
+  color: #38a169; /* Slightly softer green for success */
+  font-weight: 600;
+}
+
+.error-text {
+  margin-top: 10px;
+  color: #e53e3e; /* Standard error red */
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-page {
+    width: 90%;
+    padding: 30px;
+  }
+
+  .contact-title {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,101 @@
+.blogs-page {
+  width: 100%;
+  min-height: 100vh;
+  /* Changed from deep dark (#0d1117) to a very light, soft off-white background */
+  background: #fcfcfc; 
+  /* Changed from white to deep charcoal for high contrast and readability */
+  color: #333333; 
+  padding: 80px 10%;
+  box-sizing: border-box;
+}
+
+.blogs-header {
+  text-align: center;
+  /* Increased margin for more separation */
+  margin-bottom: 70px; 
+}
+
+.blogs-header h1 {
+  font-size: 2.8rem; /* Slightly larger heading */
+  /* Heading color matches the general text or can be a darker tone */
+  color: #1a1a1a; 
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.blogs-header p {
+  font-size: 1.05rem;
+  /* Changed from slate gray to a readable mid-gray */
+  color: #777777; 
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7; /* Increased line-height for better flow */
+}
+
+.blogs-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Wider min card size */
+  gap: 35px; /* Increased gap for more breathing room */
+}
+
+.blog-card {
+  /* Changed from dark (#161b22) to clean white */
+  background: #ffffff; 
+  /* Removed hard border and replaced with a soft, subtle shadow */
+  border: none; 
+  border-radius: 12px; /* Increased border-radius for a softer feel */
+  padding: 30px; /* Increased padding */
+  /* Soft, minimalist shadow for the 'elevated' clay look */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-8px); /* More pronounced lift on hover */
+  /* Added a slightly darker shadow on hover */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); 
+}
+
+.blog-card h2 {
+  font-size: 1.5rem;
+  /* Changed from vibrant blue (#3b82f6) to our Earthy Gold/Tan accent color */
+  color: #c98c56; 
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.blog-card p {
+  /* Changed from light gray to standard dark text color */
+  color: #555555; 
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.blog-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.blog-card li {
+  font-size: 0.95rem;
+  color: #777777; /* Soft mid-gray for list items */
+  margin-bottom: 8px;
+}
+
+.blog-card strong {
+  /* Highlighted text uses our accent color */
+  color: #c98c56; 
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .blogs-page {
+    padding: 60px 5%;
+  }
+
+  .blogs-header h1 {
+    font-size: 2.2rem;
+  }
+}

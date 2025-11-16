@@ -1,0 +1,108 @@
+.home-page {
+  width: 100%;
+  height: 100vh;
+  /* Changed from a dark blue gradient to a soft, off-white background */
+  background: linear-gradient(135deg, #fcfcfc 0%, #f5f5f5 100%); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Changed text color to deep charcoal */
+  color: #333333; 
+  text-align: center;
+  padding: 40px 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Removed the background texture/twinkle effect for minimalism */
+.home-page::before {
+  content: none; 
+}
+
+.home-content {
+  max-width: 800px; /* Slightly narrower focus */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Increased gap for visual breathing room */
+  gap: 30px; 
+}
+
+.home-title {
+  font-size: 3.5rem; /* Slightly larger title */
+  font-weight: 800; /* Bolder */
+  letter-spacing: -1px; /* Tighter spacing for modern look */
+  line-height: 1.1;
+  color: #1a1a1a; /* Very dark title */
+}
+
+.highlight {
+  /* Changed from vibrant blue to our Earthy Gold/Tan accent color */
+  color: #c98c56; 
+  /* Removed heavy text-shadow and animation for a clean, minimalist look */
+  text-shadow: none; 
+  animation: none;
+}
+
+/* Deleted @keyframes glowName as it is no longer used */
+
+.home-tagline {
+  font-size: 1.6rem;
+  /* Changed to a readable mid-gray */
+  color: #555555; 
+  font-weight: 500;
+  margin-bottom: 5px;
+  min-height: 50px;
+}
+
+.home-about {
+  font-size: 1.1rem; /* Slightly larger text */
+  line-height: 1.7;
+  /* Muted text color */
+  color: #777777; 
+  max-width: 650px;
+}
+
+.home-btn {
+  display: inline-block;
+  margin-top: 30px;
+  /* Button uses the accent color */
+  background-color: #c98c56; 
+  color: white;
+  padding: 16px 45px; /* Larger padding */
+  border-radius: 8px; /* Slightly less rounded */
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  /* Soft shadow for the 'clay' feel */
+  box-shadow: 0 4px 15px rgba(201, 140, 86, 0.4); 
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Removed the complex, glowing ::before animation for a minimalist effect */
+.home-btn::before {
+  content: none;
+}
+/* Removed @keyframes glowMove as it is no longer used */
+
+.home-btn:hover {
+  /* Slightly darker accent color on hover */
+  background-color: #b87c4a; 
+  transform: translateY(-4px); /* Increased lift */
+  /* Enhanced shadow on hover */
+  box-shadow: 0 8px 20px rgba(201, 140, 86, 0.5); 
+}
+
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 2.5rem;
+  }
+  .home-tagline {
+    font-size: 1.3rem;
+  }
+  /* ... other responsive styles remain largely the same ... */
+}

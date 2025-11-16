@@ -1,0 +1,149 @@
+.portfolio-page {
+  /* Changed from deep dark (#0d1117) to a soft, light background */
+  background: #fcfcfc; 
+  /* Changed text color to deep charcoal */
+  color: #333333; 
+  padding: 120px 8% 60px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.portfolio-header {
+  text-align: center;
+  /* Increased margin for more separation */
+  margin-bottom: 70px; 
+}
+
+.portfolio-header h1 {
+  font-size: 3rem; /* Slightly larger heading */
+  color: #1a1a1a;
+  font-weight: 800;
+}
+
+.portfolio-subtitle {
+  font-size: 1.1rem;
+  /* Soft, readable mid-gray */
+  color: #777777; 
+  margin-top: 10px;
+  line-height: 1.7;
+}
+
+.skills-section h2,
+.projects-section h2 {
+  font-size: 2.2rem; /* Consistent section heading size */
+  margin-bottom: 30px;
+  font-weight: 700;
+  /* Changed blue border to our Earthy Gold/Tan accent color */
+  border-left: 5px solid #c98c56; 
+  padding-left: 15px; /* Increased padding */
+  color: #1a1a1a;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Slightly wider boxes */
+  gap: 30px; /* Increased gap */
+  margin-bottom: 70px;
+}
+
+.skill-box {
+  /* Changed from dark (#161b22) to clean white */
+  background: #ffffff; 
+  padding: 25px; /* Increased padding */
+  border-radius: 12px; /* Softer edges */
+  /* Removed hard border, replaced with soft shadow */
+  border: none; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Soft elevation */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.skill-box:hover {
+  transform: translateY(-5px);
+  /* Deeper shadow on hover */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); 
+}
+
+.skill-box h3 {
+  font-size: 1.4rem;
+  /* Changed blue to our Earthy Gold/Tan accent color */
+  color: #c98c56; 
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.skill-box p {
+  font-size: 1rem;
+  color: #555555;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px; /* Increased gap */
+}
+
+.project-card {
+  /* Changed from dark (#161b22) to clean white */
+  background: #ffffff; 
+  padding: 30px; /* Increased padding */
+  border-radius: 12px;
+  /* Removed hard border, using soft shadow */
+  border: none; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  /* Enhanced shadow on hover */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); 
+}
+
+.project-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #1a1a1a; /* High contrast heading */
+  font-weight: 600;
+}
+
+.project-card p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #555555;
+}
+
+.project-btn {
+  display: inline-block;
+  /* Button uses the accent color */
+  background: #c98c56; 
+  color: white;
+  padding: 12px 18px; /* Increased padding */
+  border-radius: 8px; /* Softer edges */
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  /* Soft shadow for depth */
+  box-shadow: 0 4px 10px rgba(201, 140, 86, 0.3);
+}
+
+.project-btn:hover {
+  /* Slightly darker accent color on hover */
+  background: #b87c4a; 
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(201, 140, 86, 0.4);
+}
+
+@media (max-width: 768px) {
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-page {
+    padding: 80px 4% 40px;
+  }
+}
